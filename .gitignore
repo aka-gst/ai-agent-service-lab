@@ -6,5 +6,6 @@ __pycache__/
 .pytest_cache/
 artifacts/private/
 data/private/
+backups/
 *.log
 .DS_Store
