@@ -3,7 +3,7 @@
 [![Tests](https://github.com/aka-gst/ai-agent-service-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/aka-gst/ai-agent-service-lab/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Учебно-практический проект Сергея Каспировича: разобраться, как устроены AI-агенты, научиться собирать их под реальные задачи и превратить этот навык в понятную услугу для клиентов.
+Учебно-практический проект aka-gst: разобраться, как устроены AI-агенты, научиться собирать их под реальные задачи и превратить этот навык в понятную услугу для клиентов.
 
 ## Что уже работает
 

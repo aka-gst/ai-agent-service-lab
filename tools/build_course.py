@@ -294,7 +294,7 @@ def main() -> None:
     parser.add_argument(
         "--rewrite",
         action="append",
-        default=["Учебно-практический проект Сергея Каспировича=>Практикум aka-gst"],
+        default=[],
         metavar="FROM=>TO",
         help="Substitution applied to the generated web content; the public site is signed aka-gst",
     )
